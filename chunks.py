@@ -2,9 +2,9 @@ def chunk(items, size):
     """Split items into lists of size; the last list may be shorter."""
     if size < 1:
         raise ValueError("size must be at least 1")
-    return [items[i:i + size] for i in range(0, len(items) - size + 1, size)]
+    return [items[i:i + size] for i in range(0, len(items), size)]
 
 
 def flatten(groups):
     """Join a list of lists into one list."""
-    return [item for group in groups for item in group]
+    return [group[0] for group in groups if group]
