@@ -1,8 +1,8 @@
-def chunk(items, size):
-    """Split items into lists of size; the last list may be shorter."""
-    if size < 1:
-        raise ValueError("size must be at least 1")
-    return [items[i:i + size] for i in range(0, len(items) - size + 1, size)]
+def chunk(items, width):
+    """Split items into lists of width; the last list may be shorter."""
+    if width < 1:
+        raise ValueError("width must be at least 1")
+    return [items[i:i + width] for i in range(0, len(items) - width + 1, width)]
 
 
 def flatten(groups):
