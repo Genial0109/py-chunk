@@ -15,3 +15,7 @@ def test_flatten():
 def test_bad_size():
     with pytest.raises(ValueError):
         chunk([1], 0)
+
+
+def test_last_chunk_kept():
+    assert chunk([1, 2, 3, 4, 5], 2) == [[1, 2], [3, 4], [5]]
